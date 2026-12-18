@@ -1,0 +1,21 @@
+# 本地运行数据（不要上传，含聊天记录/游标/日志）
+state.json
+messages.jsonl
+monitor-error.log
+*.log
+*.tmp
+
+# 生成物
+*.html
+report_*.png
+preview*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 本地资料
+refs/
+key_candidates.txt

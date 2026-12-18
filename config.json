@@ -1,0 +1,27 @@
+{
+  "poll_seconds": 2.0,
+  "sound": true,
+  "max_popups": 4,
+  "popup_life_ms": 9000,
+  "hit_popup_life_ms": 15000,
+  "text_max": 240,
+
+  "only_keywords": true,
+  "private_always": true,
+  "keywords": ["文科", "语文", "历史", "道法", "政治", "地理"],
+  "keyword_aliases": {
+    "文科": ["文科生", "文科类"],
+    "语文": ["语文课", "语文学科"],
+    "历史": ["历史课", "历史学科"],
+    "道法": ["道德与法治", "道德法治", "道法课"],
+    "政治": ["政治学", "政治课"],
+    "地理": ["地理课", "地理学科"]
+  },
+
+  "mute_users": [],
+  "mute_groups": [],
+  "mute_keywords": [],
+  "show_system": false,
+
+  "_comment": "only_keywords=true：群聊只在命中关键词时弹窗（未命中的仍写入 messages.jsonl）；private_always=true：私聊始终提醒；mute_* 命中则不弹窗"
+}
